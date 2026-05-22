@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nivedhk18/nivedhk18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# nivedhk18
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;AI+%7C+Full+Stack+%7C+Problem+Solver;Always+Learning%2C+Always+Building" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Aspiring Software Developer | Problem Solver | Tech Enthusiast
+
+</div>
+
+
+---
+
+## 🚀 About Me
+
+- 🎓 Computer Science Student
+- 💻 Passionate about Full Stack & AI Development
+- 🚀 Building real-world projects using React, Flutter & FastAPI
+- 🌱 Currently learning AI Engineering
+- ⚡ Love building useful products
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+- c++
+- Python
+- JavaScript
+- HTML
+- SQL
+
+### Frameworks & Tools
+- React
+- Flutter
+- FastAPI
+- Firebase
+- PostgreSQL
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 🔹 AI Interview Preparation System
+Adaptive AI-based interview preparation platform.
+
+### 🔹 Smart Waste Management System
+Flutter + Firebase smart waste management application.
+
+---
+
+
+
