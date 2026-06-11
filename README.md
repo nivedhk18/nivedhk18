@@ -29,14 +29,17 @@
 - JavaScript
 - HTML
 - SQL
+  
 
 ### Frameworks & Tools
 - React
 - Flutter
 - FastAPI
 - Firebase
-- PostgreSQL
 - Git & GitHub
+- scikit-learn
+- numpy
+- pandas
 
 ---
 
